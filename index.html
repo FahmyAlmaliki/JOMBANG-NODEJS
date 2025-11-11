@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monitoring Cuaca - Jombang Weather Station</title>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>🌤️ Sistem Monitoring Cuaca</h1>
+            <p class="subtitle">Real-time Weather Monitoring Dashboard - Jombang Weather Station</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Curah Hujan -->
+        <section class="chart-section">
+            <div class="chart-header">
+                <h2>💧 Curah Hujan</h2>
+                <p>Monitoring intensitas curah hujan real-time</p>
+            </div>
+            <div class="chart-container" data-panel="curahHujan"></div>
+        </section>
+
+        <!-- Tekanan Udara -->
+        <section class="chart-section">
+            <div class="chart-header">
+                <h2>🌡️ Tekanan Udara</h2>
+                <p>Monitoring tekanan atmosfer</p>
+            </div>
+            <div class="chart-container" data-panel="tekananUdara"></div>
+        </section>
+
+        <!-- Kelembaban -->
+        <section class="chart-section">
+            <div class="chart-header">
+                <h2>💦 Kelembaban</h2>
+                <p>Monitoring kelembaban udara relatif</p>
+            </div>
+            <div class="chart-container" data-panel="kelembaban"></div>
+        </section>
+
+        <!-- Suhu Temperatur -->
+        <section class="chart-section">
+            <div class="chart-header">
+                <h2>🌡️ Suhu Temperatur</h2>
+                <p>Monitoring suhu udara</p>
+            </div>
+            <div class="chart-container" data-panel="suhu"></div>
+        </section>
+
+        <!-- Kecepatan Angin -->
+        <section class="chart-section">
+            <div class="chart-header">
+                <h2>💨 Kecepatan Angin</h2>
+                <p>Monitoring kecepatan angin</p>
+            </div>
+            <div class="chart-container" data-panel="kecepatanAngin"></div>
+        </section>
+
+        <!-- Arah Angin -->
+        <section class="chart-section">
+            <div class="chart-header">
+                <h2>🧭 Arah Angin</h2>
+                <p>Monitoring arah angin</p>
+            </div>
+            <div class="chart-container" data-panel="arahAngin"></div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Sistem Monitoring Cuaca. All rights reserved.</p>
+            <p>Data source: Grafana Dashboard - Jombang Weather Station</p>
+        </div>
+    </footer>
+
+    <script type="module" src="/main.js"></script>
+</body>
+</html>
